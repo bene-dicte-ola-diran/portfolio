@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Bénédicte O. | Mon Portfolio Pro</title>
+        <link rel="stylesheet" href="styles.css">
+        <link
+            href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+            rel="stylesheet">
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    </head>
+    <body>
+
+        <nav class="navbar">
+            <div class="logo">BENEDICTE<span>.DEV</span></div>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#projects">Projets</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="menu-toggle" id="mobile-menu">
+            <i class="fas fa-bars"></i>
+        </div>
+        <div class="message-emoji">
+
+        </div>
+        <div class="chat-container" id="chat-box">
+            <div class="chat-header">
+                <div class="status-dot"></div>
+                <span>Assistant IA</span>
+                <span class="powered-by">Gemini Powered</span>
+            </div>
+
+            <div class="chat-messages" id="chat-messages">
+            </div>
+
+            <div class="chat-input-area">
+                <input type="text" id="user-input"
+                    placeholder="Posez une question...">
+                <button id="send-btn"><i
+                        class="fas fa-paper-plane"></i></button>
+            </div>
+
+        </div>
+
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <p class="subtitle">Technicienne en Informatique Industrielle &
+                    Maintenance</p>
+                <h1 class="title">L'ingénierie <br><span
+                        class="text-gradient">Électronique</span> <br>rencontre
+                    le
+                    Design.</h1>
+                <p class="description">
+                    Développeuse front-end & systèmes embarqués, je donne vie
+                    aux idées à travers le code et le design. J’allie la
+                    puissance du hardware (ESP32/Arduino) et de la programmation
+                    IoT à l’élégance du Web et du graphisme pour concevoir des
+                    expériences utilisateur uniques.
+                </p>
+                <div class="btn-group">
+                    <a href="#projects" class="btn btn-primary">Voir mes
+                        projets</a>
+                    <a href="#contact" class="btn btn-secondary">Me
+                        contacter</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="cercle-image un">
+                    <div class="cercle-image deux">
+                        <div class="cercle-image trois">
+                            <img src="mee.png" alt="me" class="me-img">
+                        </div>
+                    </div>
+                </div>
+                <div class="emoji">
+                    👋
+                </div>
+            </div>
+            <div class="bottom-emoji"><i
+                    class="fas fa-chevron-down"></i></div>
+        </section>
+
+        <section id="about" class="about">
+            <h2 class="section-title">À Propos & <span
+                    class="text-gradient">Compétences</span></h2>
+
+            <div class="container about-grid">
+                <div class="about-text">
+                    <h3>L'ingénierie du code et du hardware</h3>
+                    <p>Je fusionne la puissance de l'IoT (ESP32/Arduino) et du
+                        Web Frontend pour transformer des concepts complexes en
+                        solutions tangibles. Passionnée par l'artisanat du code
+                        propre, j'allie cette rigueur technique à une expertise
+                        en design graphique.</p>
+
+                    <div class="stats">
+                        <div class="stat-card">
+                            <span class="stat-num">2024</span>
+                            <span class="stat-label">Licence</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-num">20+</span>
+                            <span class="stat-label">Supports Visuelles</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <i class="fas fa-microchip"></i> <span
+                                class="skill-percent">90%</span>
+                        </div>
+                        <h4>Électronique (IoT)</h4>
+                        <div class="progress-bar"><div class="progress"
+                                style="width: 90%;"></div></div>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <i class="fab fa-js"></i> <span
+                                class="skill-percent">80%</span>
+                        </div>
+                        <h4>Développement Web</h4>
+                        <div class="progress-bar"><div class="progress"
+                                style="width: 80%;"></div></div>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <i class="fas fa-palette"></i> <span
+                                class="skill-percent">90%</span>
+                        </div>
+                        <h4>Graphisme (PS/AI/Canva)</h4>
+                        <div class="progress-bar"><div class="progress"
+                                style="width: 90%;"></div></div>
+                    </div>
+
+                    <div class="skill-card">
+                        <div class="skill-header">
+                            <i class="fas fa-robot"></i> <span
+                                class="skill-percent">75%</span>
+                        </div>
+                        <h4>IA Integration</h4>
+                        <div class="progress-bar"><div class="progress"
+                                style="width: 75%;"></div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects">
+            <h2 class="section-title projects-title">Projets <span
+                    class="text-gradient">Sélectionnés</span></h2>
+
+            <div class="project-grid">
+                <a href="#" class="project-card">
+                    <div class="project-img-container blue-glow">
+                        <img src="esp.png" alt="QR Code" class="project-img">
+                        <div class="project-overlay">
+                            <div
+                                class="tags"><span>IoT</span><span>C++</span></div>
+                            <h4>Sécurité Intelligente</h4>
+                            <p>Accès QR Code / ESP32</p>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="#" class="project-card">
+                    <div class="project-img-container green-glow">
+                        <img src="arduino.png" alt="Solaire"
+                            class="project-img">
+                        <div class="project-overlay">
+                            <div class="tags"><span>Énergie</span></div>
+                            <h4>Solution Énergétique</h4>
+                            <p>Système Solaire Arduino</p>
+                        </div>
+                    </div>
+                </a>
+
+                <a
+                    href="https://bene-dicte-ola-diran.github.io/mon-premier-depot/"
+                    target="_blank" class="project-card">
+                    <div class="project-img-container blue-glow">
+                        <img src="theme.png" alt="Web 1" class="project-img">
+                        <div class="project-overlay">
+                            <div class="tags"><span>HTML/CSS</span></div>
+                            <h4>Site Devoir Classe 1</h4>
+                            <p>Mon Premier Dépôt</p>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="https://bene-dicte-ola-diran.github.io/Devoir1/"
+                    target="_blank" class="project-card">
+                    <div class="project-img-container blue-glow">
+                        <img src="devoir.png" alt="Web 2" class="project-img">
+                        <div class="project-overlay">
+                            <div class="tags"><span>JS / Design</span></div>
+                            <h4>Site Devoir Classe 2</h4>
+                            <p>Interface Responsive</p>
+                        </div>
+                    </div>
+                </a>
+
+                <a href="myPortfolioGraphic.html" class="project-card">
+                    <div class="project-img-container purple-glow">
+                        <img src="avocat.png" alt="Graphisme"
+                            class="project-img">
+                        <div class="project-overlay">
+                            <div
+                                class="tags"><span>Design</span><span>PS</span></div>
+                            <h4>Communication Visuelle</h4>
+                            <p>Flyers & Branding</p>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <footer id="contact">
+            <h2 class="section-title">Démarrons un <span
+                    class="text-gradient">Projet</span></h2>
+            <p>Intéressé par une collaboration ? N'hésitez pas à m'envoyer un
+                message.</p>
+            <section class="contact-container">
+                <form id="contact-form">
+                    <div class="input-group">
+                        <div class="field">
+                            <label for="name">Nom</label>
+                            <input type="text" id="name" placeholder="Votre nom"
+                                required>
+                        </div>
+                        <div class="field">
+                            <label for="email">Email</label>
+                            <input type="email" id="email"
+                                placeholder="votre@email.com" required>
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label for="message">Message</label>
+                        <textarea id="message" rows="6"
+                            placeholder="Décrivez votre projet..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Envoyer le
+                        message</button>
+                </form>
+            </section>
+            <div class="social-links">
+                <a href="https://github.com/bene-dicte-ola-diran"
+                    target="_blank" class="social-icon"><i
+                        class="fab fa-github"></i></a>
+                <a href="https://linkedin.com/in/bénédicte-oladiran-a7a483326"
+                    target="_blank" class="social-icon"><i
+                        class="fab fa-linkedin"></i></a>
+                <a href="#" target="_blank" class="social-icon"><i
+                        class="fab fa-twitter"></i></a>
+                <a href="#" target="_blank" class="social-icon"><i
+                        class="fas fa-basketball-ball"></i></a>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 benedicte.Dev. Tous droits réservés.</p>
+                <p class="credits">Designed with CSS. Powered by Me.</p>
+            </div>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>
